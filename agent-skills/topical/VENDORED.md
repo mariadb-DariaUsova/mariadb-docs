@@ -8,9 +8,9 @@ local edits would be lost. File content bugs against the upstream repository.
 | Field | Value |
 | --- | --- |
 | Upstream repository | https://github.com/MariaDB/skills |
-| Pinned ref (commit) | `86623494f8051e766c973d35c1f07368c3b4c267` |
+| Pinned ref (commit) | `ce24a3cf36a403dcb5f8a121cfb3609fb6ec88d3` |
 | Upstream license | **MIT** — Copyright (c) 2026 Robert Silén; see `LICENSE` in this directory |
-| Last synced | 2026-06-24 |
+| Last synced | 2026-12-28 |
 | Synced by | `.github/workflows/sync-topical-skills.yml` (weekly + manual); initial vendor was manual |
 
 ## What is vendored
